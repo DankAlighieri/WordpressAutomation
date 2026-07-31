@@ -1,0 +1,3 @@
+# Opcional: leitura local de dimensões e metadados de imagens.
+# Pode exigir bibliotecas nativas em alguns ambientes Python.
+Pillow>=10.0
